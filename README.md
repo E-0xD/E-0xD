@@ -1,4 +1,4 @@
-# Hi there, my name is Daniel👋
+# Hi there, my name is Daniel
 
 ## About Me
 
